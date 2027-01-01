@@ -6,7 +6,7 @@
 """MetaSAug (Li et al., CVPR 2021) for a linear classifier on fixed features.
 
 The class covariances start from the training images. They move along the gradient of the cross-entropy on extra
-labelled images, taken through one gradient step of the classifier. After every step the classifier is fitted again.
+labelled images, taken through one gradient step of the classifier. After every step the classifier is refitted.
 The extra images (ten per class) come from the tuning half. The other methods receive them only in the
 equal-data comparison.
 """

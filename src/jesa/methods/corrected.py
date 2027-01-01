@@ -3,9 +3,9 @@
 # Copyright (c) 2027 M. Fazri Nizar. All Rights Reserved.
 # Licensed under the Apache License, Version 2.0 [see LICENSE for details]
 # ------------------------------------------------------------------------
-"""The jointly estimated means and covariance inside published losses.
+"""Joint estimation in competing losses.
 
-The loss receives the training features after the joint correction of the class means, so every class mean that it uses
+The loss receives the training features after the mean correction, so every class mean that it uses
 is a corrected one, and its own-class term uses the pooled covariance. All other parts and settings stay the same. The
 biases are refitted on the real features, as in the proposed loss.
 """

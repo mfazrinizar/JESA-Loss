@@ -3,7 +3,7 @@
 # Copyright (c) 2027 M. Fazri Nizar. All Rights Reserved.
 # Licensed under the Apache License, Version 2.0 [see LICENSE for details]
 # ------------------------------------------------------------------------
-"""The joint correction of the class means."""
+"""Mean correction."""
 from __future__ import annotations
 
 import pytest

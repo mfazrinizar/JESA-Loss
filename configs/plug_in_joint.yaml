@@ -1,4 +1,4 @@
-# The jointly estimated means and covariance inside published losses. Compare with results/main.
+# Joint estimation in competing losses. Compare with results/main.
 name: plug_in_joint
 kind: long_tailed
 datasets: [bloodmnist, organamnist, dermamnist, pathmnist, tissuemnist, eurosat, svhn, galaxy10,

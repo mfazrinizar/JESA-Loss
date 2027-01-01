@@ -1,4 +1,4 @@
-# The pooled covariance inside published losses. Compare with results/main.
+# The pooled covariance in competing losses. Compare with results/main.
 name: plug_in_pooled
 kind: long_tailed
 datasets: [bloodmnist, organamnist, dermamnist, pathmnist, tissuemnist, eurosat, svhn, galaxy10,

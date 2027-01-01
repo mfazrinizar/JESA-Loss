@@ -1,4 +1,4 @@
-# The correction of the class means at several strengths: distances and errors of rare classes, and accuracy.
+# Mean correction at several strengths: distances and errors for the rarest third, and accuracy.
 name: correction
 kind: correction
 datasets: [bloodmnist, organamnist, dermamnist, pathmnist, tissuemnist, eurosat, svhn, galaxy10,

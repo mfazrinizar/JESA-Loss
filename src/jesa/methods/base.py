@@ -88,7 +88,7 @@ class Method:
 
 
 class CorrectedMeans(Method):
-    """Mixin: every training feature moves by the joint correction of its class mean (:mod:`jesa.means`).
+    """Mixin: every training feature moves by the shift of its class (:mod:`jesa.means`).
 
     The weights are trained on the moved features. The biases are then refitted on the real ones, so that the prior
     condition of logit adjustment holds for the images themselves.

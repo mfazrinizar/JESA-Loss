@@ -3,7 +3,7 @@
 # Copyright (c) 2027 M. Fazri Nizar. All Rights Reserved.
 # Licensed under the Apache License, Version 2.0 [see LICENSE for details]
 # ------------------------------------------------------------------------
-"""What the correction of the class means does to rare classes: distances, errors and accuracy at several strengths."""
+"""Mean correction at several strengths: distances and errors for the rarest third of the classes, and accuracy."""
 from __future__ import annotations
 
 from functools import cached_property
@@ -56,7 +56,7 @@ class RareClassDistances:
         return self.true + self.noise * (1 / counts[self.rare] + 1 / counts[self.rival])
 
     def measure(self, means: Tensor) -> dict[str, float]:
-        """Distance and error of the rare classes, both as means over these classes."""
+        """Distance and error for the rarest third, both as means over these classes."""
         means = means.cpu()
         error = ((means - self.reference)[self.rare] @ self.root).pow(2).sum(1)
         return {"distance": self._squared(means)[self.rare, self.rival].mean().item(), "error": error.mean().item()}

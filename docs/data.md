@@ -76,7 +76,7 @@ data for another purpose. DermaMNIST, for example, is for non-commercial use onl
 ## Pools and splits
 
 A pool holds at most 1,200 images per class (600 for Food-101 and EMNIST Letters). They are drawn with a fixed generator, so every
-backbone sees the same images.
+encoder sees the same images.
 
 For a seed and an imbalance ratio, `jesa.data.long_tailed_split` does the following:
 
@@ -96,7 +96,7 @@ jesa-features all --data-root data --out features
 
 This writes one file `features/<dataset>_<backbone>.npz` with the arrays `features` and `labels`.
 
-| Name | Backbone | Weights | Input size |
+| Name | Encoder | Weights | Input size |
 |---|---|---|---|
 | `dinov2_s` | DINOv2 ViT-S/14 | [facebook/dinov2-small](https://huggingface.co/facebook/dinov2-small) | 112, or 224 for RESISC45, Food-101 and Galaxy10 |
 | `dinov2_b` | DINOv2 ViT-B/14 | [facebook/dinov2-base](https://huggingface.co/facebook/dinov2-base) | 112, or 224 for RESISC45, Food-101 and Galaxy10 |

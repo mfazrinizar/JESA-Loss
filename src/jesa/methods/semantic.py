@@ -75,7 +75,7 @@ class PooledFixed(_Fixed, Pooled):
 
 
 class Joint(CorrectedMeans, Pooled):
-    """The proposed loss: the class means and one shared covariance are estimated jointly from all classes."""
+    """The proposed loss: the class means and a pooled covariance are estimated jointly from all classes."""
 
 
 class JointFixed(_Fixed, Joint):
@@ -95,7 +95,7 @@ class JointShiftedBiases(Joint):
 
 
 class SeparateMeans(Joint):
-    """The mean of every class is shrunk by itself (James-Stein) in place of the joint correction."""
+    """The mean of every class is shrunk by itself (James-Stein) in place of the mean correction."""
 
     joint = False
 

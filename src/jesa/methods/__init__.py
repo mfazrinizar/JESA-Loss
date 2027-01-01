@@ -44,7 +44,7 @@ METHODS: dict[str, type[Method]] = {
     "separate_means": SeparateMeans,
     "la_means": LogitAdjustmentMeans,
     "isda_means": ClassWiseMeans,
-    # published losses
+    # competing losses
     "ce": CrossEntropy,
     "la": LogitAdjustment,
     "cbs": ClassBalancedSoftmax,
@@ -54,11 +54,11 @@ METHODS: dict[str, type[Method]] = {
     "icda": ICDA,
     "risda": RISDA,
     "ifa": ImplicitFeatureAugmentation,
-    # the jointly estimated means and covariance inside published losses
+    # joint estimation in competing losses
     "metasaug_joint": JointMetaSAug,
     "icda_joint": JointICDA,
     "risda_joint": JointRISDA,
-    # the pooled covariance inside published losses
+    # the pooled covariance in competing losses
     "metasaug_pooled": PooledMetaSAug,
     "icda_pooled": PooledICDA,
     "risda_pooled": PooledRISDA,

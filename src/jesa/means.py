@@ -3,12 +3,12 @@
 # Copyright (c) 2027 M. Fazri Nizar. All Rights Reserved.
 # Licensed under the Apache License, Version 2.0 [see LICENSE for details]
 # ------------------------------------------------------------------------
-"""Joint correction of the class means.
+"""Mean correction for all classes together.
 
 The mean of a class with ``n`` training images carries noise with the covariance ``S / n``. With few images and many
-features this noise is larger than the differences between the classes, and it makes a rare class look farther from all
+features this noise is larger than the differences between the classes, and it makes a tail class look farther from all
 other classes than it is. One class alone does not show which part of its mean is noise. All classes together do:
-directions in which several classes differ stand out from the noise level, which is known from the class sizes.
+directions in which several classes differ stand out from the noise, whose size is known from the class sizes.
 
 :func:`corrected_means` applies the matrix version of James-Stein shrinkage (Efron and Morris, 1972) to the contrasts
 between the class means, in the whitened space of the within-class covariance and separately for bands of its
@@ -101,9 +101,9 @@ def corrected_means(
     features: Tensor, labels: Tensor, num_classes: int, seed: int = 0, strength: float = STRENGTH,
     splits: int = SPLITS, joint: bool = True,
 ) -> Tensor:
-    """The class means ``[K, d]`` after the joint correction, computed from the training images only.
+    """The class means ``[K, d]`` after the mean correction, computed from the training images only.
 
-    One half of the images defines the whitened coordinates and the other half the noise level in them, so the noise
+    One half of the images defines the whitened coordinates and the other half the noise variance in them, so the noise
     is not underestimated. The result is the average over both roles and over several random splits. The mean of all
     images does not change.
 
