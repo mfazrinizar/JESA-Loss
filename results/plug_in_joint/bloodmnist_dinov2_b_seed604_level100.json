@@ -1,0 +1,64 @@
+{
+ "experiment": "plug_in_joint",
+ "dataset": "bloodmnist",
+ "backbone": "dinov2_b",
+ "seed": 604,
+ "level": 100,
+ "results": {
+  "metasaug_joint": {
+   "balanced_accuracy": 90.37036895751953,
+   "rarest_third": 88.33024501800537,
+   "macro_f1": 84.90168762207031,
+   "setting": {
+    "strength": 2.0,
+    "step": 0.01,
+    "l2": 0.03
+   },
+   "setting_f1": {
+    "strength": 2.0,
+    "step": 0.01,
+    "l2": 0.03,
+    "offset": 0.3
+   },
+   "settings_tried": 18
+  },
+  "icda_joint": {
+   "balanced_accuracy": 89.6652340888977,
+   "rarest_third": 84.80247259140015,
+   "macro_f1": 80.51373291015625,
+   "setting": {
+    "strength": 1.0,
+    "l2": 0.03
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.01,
+    "offset": -0.1
+   },
+   "settings_tried": 13
+  },
+  "risda_joint": {
+   "balanced_accuracy": 89.52909708023071,
+   "rarest_third": 86.16975545883179,
+   "macro_f1": 83.26539611816406,
+   "setting": {
+    "version": "single",
+    "graph": "training",
+    "alpha": 0.0,
+    "beta": 2.0,
+    "weights": "prior",
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "version": "single",
+    "graph": "training",
+    "alpha": 0.0,
+    "beta": 2.0,
+    "weights": "prior",
+    "l2": 0.03,
+    "offset": 0.2
+   },
+   "settings_tried": 131
+  }
+ }
+}

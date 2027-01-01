@@ -1,0 +1,64 @@
+{
+ "experiment": "plug_in_joint",
+ "dataset": "emnist_letters",
+ "backbone": "deit_ti",
+ "seed": 604,
+ "level": 100,
+ "results": {
+  "metasaug_joint": {
+   "balanced_accuracy": 72.53846526145935,
+   "rarest_third": 62.87499666213989,
+   "macro_f1": 66.89725494384766,
+   "setting": {
+    "strength": 2.0,
+    "step": 0.03,
+    "l2": 0.01
+   },
+   "setting_f1": {
+    "strength": 2.0,
+    "step": 0.03,
+    "l2": 0.01,
+    "offset": 0.3
+   },
+   "settings_tried": 15
+  },
+  "icda_joint": {
+   "balanced_accuracy": 73.84614944458008,
+   "rarest_third": 60.249996185302734,
+   "macro_f1": 68.80562591552734,
+   "setting": {
+    "strength": 2.0,
+    "l2": 0.01
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.01,
+    "offset": 0.3
+   },
+   "settings_tried": 13
+  },
+  "risda_joint": {
+   "balanced_accuracy": 73.96153807640076,
+   "rarest_third": 62.87499666213989,
+   "macro_f1": 69.5086441040039,
+   "setting": {
+    "version": "paper",
+    "graph": "cross_validation",
+    "alpha": 0.25,
+    "beta": 1.0,
+    "weights": "prior",
+    "l2": 0.01
+   },
+   "setting_f1": {
+    "version": "paper",
+    "graph": "cross_validation",
+    "alpha": 0.25,
+    "beta": 1.0,
+    "weights": "prior",
+    "l2": 0.01,
+    "offset": 0.5
+   },
+   "settings_tried": 131
+  }
+ }
+}

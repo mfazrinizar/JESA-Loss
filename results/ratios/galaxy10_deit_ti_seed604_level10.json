@@ -1,0 +1,105 @@
+{
+ "experiment": "ratios",
+ "dataset": "galaxy10",
+ "backbone": "deit_ti",
+ "seed": 604,
+ "level": 10,
+ "results": {
+  "la": {
+   "balanced_accuracy": 45.36721408367157,
+   "rarest_third": 43.35802495479584,
+   "macro_f1": 43.23385238647461,
+   "setting": {
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "l2": 0.1,
+    "offset": 0.9
+   },
+   "settings_tried": 7
+  },
+  "la_whitened": {
+   "balanced_accuracy": 45.00940442085266,
+   "rarest_third": 41.98559522628784,
+   "macro_f1": 44.57600021362305,
+   "setting": {
+    "ridge": 10.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "ridge": 10.0,
+    "l2": 0.1,
+    "offset": 0.6
+   },
+   "settings_tried": 24
+  },
+  "isda": {
+   "balanced_accuracy": 44.977304339408875,
+   "rarest_third": 42.71193444728851,
+   "macro_f1": 43.79955291748047,
+   "setting": {
+    "strength": 0.5,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 0.25,
+    "l2": 0.1,
+    "offset": 0.4
+   },
+   "settings_tried": 28
+  },
+  "risda": {
+   "balanced_accuracy": 45.49292027950287,
+   "rarest_third": 44.12345886230469,
+   "macro_f1": 44.19797134399414,
+   "setting": {
+    "version": "paper",
+    "graph": "training",
+    "alpha": 0.1,
+    "beta": 0.5,
+    "weights": "prior",
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "version": "single",
+    "graph": "cross_validation",
+    "alpha": 0.1,
+    "beta": 0.5,
+    "weights": "prior",
+    "l2": 0.1,
+    "offset": 0.4
+   },
+   "settings_tried": 131
+  },
+  "pooled": {
+   "balanced_accuracy": 46.39988839626312,
+   "rarest_third": 43.33950877189636,
+   "macro_f1": 45.26284408569336,
+   "setting": {
+    "strength": 1.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 0.25,
+    "l2": 0.03,
+    "offset": 0.5
+   },
+   "settings_tried": 28
+  },
+  "joint": {
+   "balanced_accuracy": 46.98507785797119,
+   "rarest_third": 43.4567928314209,
+   "macro_f1": 45.39499282836914,
+   "setting": {
+    "strength": 0.25,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 0.25,
+    "l2": 0.03,
+    "offset": 0.4
+   },
+   "settings_tried": 28
+  }
+ }
+}

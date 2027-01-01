@@ -1,0 +1,49 @@
+{
+ "experiment": "correction",
+ "dataset": "eurosat",
+ "backbone": "dinov2_s",
+ "seed": 602,
+ "level": 100,
+ "results": {
+  "strength_0": {
+   "true_distance": 114.55191802978516,
+   "expected_distance": 216.0299530029297,
+   "distance": 272.5655822753906,
+   "error": 161.61044311523438,
+   "balanced_accuracy": 84.89999771118164,
+   "rarest_third": 71.49999737739563
+  },
+  "strength_0.25": {
+   "true_distance": 114.55191802978516,
+   "expected_distance": 216.0299530029297,
+   "distance": 243.3920135498047,
+   "error": 146.40257263183594,
+   "balanced_accuracy": 85.04999876022339,
+   "rarest_third": 71.83333039283752
+  },
+  "strength_0.5": {
+   "true_distance": 114.55191802978516,
+   "expected_distance": 216.0299530029297,
+   "distance": 216.35926818847656,
+   "error": 132.8520050048828,
+   "balanced_accuracy": 85.04999876022339,
+   "rarest_third": 71.66666984558105
+  },
+  "strength_0.75": {
+   "true_distance": 114.55191802978516,
+   "expected_distance": 216.0299530029297,
+   "distance": 191.4674530029297,
+   "error": 120.95880126953125,
+   "balanced_accuracy": 85.30000448226929,
+   "rarest_third": 72.66666293144226
+  },
+  "strength_1": {
+   "true_distance": 114.55191802978516,
+   "expected_distance": 216.0299530029297,
+   "distance": 168.71656799316406,
+   "error": 110.72296142578125,
+   "balanced_accuracy": 85.19999384880066,
+   "rarest_third": 72.33333587646484
+  }
+ }
+}

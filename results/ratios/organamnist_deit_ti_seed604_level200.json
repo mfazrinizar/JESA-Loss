@@ -1,0 +1,105 @@
+{
+ "experiment": "ratios",
+ "dataset": "organamnist",
+ "backbone": "deit_ti",
+ "seed": 604,
+ "level": 200,
+ "results": {
+  "la": {
+   "balanced_accuracy": 79.18182015419006,
+   "rarest_third": 73.33333492279053,
+   "macro_f1": 73.67958068847656,
+   "setting": {
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "l2": 0.03,
+    "offset": 0.3
+   },
+   "settings_tried": 7
+  },
+  "la_whitened": {
+   "balanced_accuracy": 81.00000023841858,
+   "rarest_third": 72.83333539962769,
+   "macro_f1": 75.97203826904297,
+   "setting": {
+    "ridge": 0.3,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "ridge": 0.3,
+    "l2": 0.1,
+    "offset": 0.3
+   },
+   "settings_tried": 24
+  },
+  "isda": {
+   "balanced_accuracy": 79.7272801399231,
+   "rarest_third": 69.83333826065063,
+   "macro_f1": 73.80950164794922,
+   "setting": {
+    "strength": 2.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 4.0,
+    "l2": 0.03,
+    "offset": 0.0
+   },
+   "settings_tried": 28
+  },
+  "risda": {
+   "balanced_accuracy": 81.7727267742157,
+   "rarest_third": 76.66666507720947,
+   "macro_f1": 76.67186737060547,
+   "setting": {
+    "version": "repeated",
+    "graph": "cross_validation",
+    "alpha": 0.1,
+    "beta": 4.0,
+    "weights": "prior",
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "version": "repeated",
+    "graph": "cross_validation",
+    "alpha": 0.1,
+    "beta": 4.0,
+    "weights": "prior",
+    "l2": 0.01,
+    "offset": 0.2
+   },
+   "settings_tried": 131
+  },
+  "pooled": {
+   "balanced_accuracy": 80.13637065887451,
+   "rarest_third": 73.16667437553406,
+   "macro_f1": 74.42497253417969,
+   "setting": {
+    "strength": 2.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 4.0,
+    "l2": 0.01,
+    "offset": 0.1
+   },
+   "settings_tried": 28
+  },
+  "joint": {
+   "balanced_accuracy": 80.72726726531982,
+   "rarest_third": 74.6666669845581,
+   "macro_f1": 75.30660247802734,
+   "setting": {
+    "strength": 2.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 2.0,
+    "l2": 0.01,
+    "offset": 0.2
+   },
+   "settings_tried": 28
+  }
+ }
+}

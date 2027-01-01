@@ -1,0 +1,105 @@
+{
+ "experiment": "ratios",
+ "dataset": "cifar100",
+ "backbone": "deit_ti",
+ "seed": 602,
+ "level": 200,
+ "results": {
+  "la": {
+   "balanced_accuracy": 58.52000117301941,
+   "rarest_third": 37.454548478126526,
+   "macro_f1": 52.855716705322266,
+   "setting": {
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "l2": 0.03,
+    "offset": 0.4
+   },
+   "settings_tried": 7
+  },
+  "la_whitened": {
+   "balanced_accuracy": 58.75999927520752,
+   "rarest_third": 37.272727489471436,
+   "macro_f1": 54.81977462768555,
+   "setting": {
+    "ridge": 3.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "ridge": 0.3,
+    "l2": 0.1,
+    "offset": 0.4
+   },
+   "settings_tried": 24
+  },
+  "isda": {
+   "balanced_accuracy": 59.25999879837036,
+   "rarest_third": 39.818182587623596,
+   "macro_f1": 53.80584716796875,
+   "setting": {
+    "strength": 0.25,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.03,
+    "offset": 0.4
+   },
+   "settings_tried": 28
+  },
+  "risda": {
+   "balanced_accuracy": 59.31999683380127,
+   "rarest_third": 39.69697058200836,
+   "macro_f1": 53.87965393066406,
+   "setting": {
+    "version": "single",
+    "graph": "cross_validation",
+    "alpha": 0.1,
+    "beta": 0.25,
+    "weights": "prior",
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "version": "repeated",
+    "graph": "cross_validation",
+    "alpha": 0.0,
+    "beta": 1.0,
+    "weights": "prior",
+    "l2": 0.1,
+    "offset": 0.4
+   },
+   "settings_tried": 131
+  },
+  "pooled": {
+   "balanced_accuracy": 59.859997034072876,
+   "rarest_third": 40.545454621315,
+   "macro_f1": 55.56989288330078,
+   "setting": {
+    "strength": 2.0,
+    "l2": 0.03
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.03,
+    "offset": 0.5
+   },
+   "settings_tried": 28
+  },
+  "joint": {
+   "balanced_accuracy": 59.81999635696411,
+   "rarest_third": 40.66666662693024,
+   "macro_f1": 55.54096603393555,
+   "setting": {
+    "strength": 2.0,
+    "l2": 0.03
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.03,
+    "offset": 0.5
+   },
+   "settings_tried": 28
+  }
+ }
+}

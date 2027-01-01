@@ -1,0 +1,67 @@
+{
+ "experiment": "pretrained_resnet",
+ "dataset": "bloodmnist",
+ "backbone": "resnet18",
+ "seed": 602,
+ "level": 100,
+ "results": {
+  "la": {
+   "balanced_accuracy": 80.95347881317139,
+   "rarest_third": 67.64506101608276,
+   "macro_f1": 75.61483001708984,
+   "setting": {
+    "l2": 0.03
+   },
+   "setting_f1": {
+    "l2": 0.01,
+    "offset": 0.5
+   },
+   "settings_tried": 7
+  },
+  "isda": {
+   "balanced_accuracy": 81.87257051467896,
+   "rarest_third": 70.746910572052,
+   "macro_f1": 78.23816680908203,
+   "setting": {
+    "strength": 4.0,
+    "l2": 0.3
+   },
+   "setting_f1": {
+    "strength": 2.0,
+    "l2": 0.03,
+    "offset": 0.2
+   },
+   "settings_tried": 28
+  },
+  "pooled": {
+   "balanced_accuracy": 83.35405588150024,
+   "rarest_third": 71.92283868789673,
+   "macro_f1": 78.42597961425781,
+   "setting": {
+    "strength": 2.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 0.5,
+    "l2": 0.01,
+    "offset": 0.2
+   },
+   "settings_tried": 28
+  },
+  "joint": {
+   "balanced_accuracy": 83.36485624313354,
+   "rarest_third": 71.17283940315247,
+   "macro_f1": 79.69506072998047,
+   "setting": {
+    "strength": 2.0,
+    "l2": 0.03
+   },
+   "setting_f1": {
+    "strength": 0.5,
+    "l2": 0.03,
+    "offset": 0.3
+   },
+   "settings_tried": 28
+  }
+ }
+}

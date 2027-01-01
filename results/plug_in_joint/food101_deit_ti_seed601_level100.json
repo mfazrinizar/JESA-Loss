@@ -1,0 +1,64 @@
+{
+ "experiment": "plug_in_joint",
+ "dataset": "food101",
+ "backbone": "deit_ti",
+ "seed": 601,
+ "level": 100,
+ "results": {
+  "metasaug_joint": {
+   "balanced_accuracy": 48.6138641834259,
+   "rarest_third": 46.454545855522156,
+   "macro_f1": 43.81570053100586,
+   "setting": {
+    "strength": 1.0,
+    "step": 0.1,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 0.25,
+    "step": 0.3,
+    "l2": 0.1,
+    "offset": 0.5
+   },
+   "settings_tried": 15
+  },
+  "icda_joint": {
+   "balanced_accuracy": 49.28712546825409,
+   "rarest_third": 45.63636779785156,
+   "macro_f1": 44.48037338256836,
+   "setting": {
+    "strength": 0.5,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 0.5,
+    "l2": 0.03,
+    "offset": 0.5
+   },
+   "settings_tried": 13
+  },
+  "risda_joint": {
+   "balanced_accuracy": 49.23762381076813,
+   "rarest_third": 45.212122797966,
+   "macro_f1": 43.970115661621094,
+   "setting": {
+    "version": "single",
+    "graph": "training",
+    "alpha": 0.1,
+    "beta": 0.5,
+    "weights": "prior",
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "version": "single",
+    "graph": "training",
+    "alpha": 0.1,
+    "beta": 0.5,
+    "weights": "prior",
+    "l2": 0.03,
+    "offset": 0.4
+   },
+   "settings_tried": 131
+  }
+ }
+}

@@ -1,0 +1,19 @@
+# The main comparison when every method receives the ten extra images per class of MetaSAug.
+name: equal_data
+kind: equal_data
+datasets: [bloodmnist, organamnist, dermamnist, pathmnist, tissuemnist, eurosat, svhn, galaxy10,
+           emnist_letters, cifar100, resisc45, food101]
+backbones: [dinov2_s, dinov2_b, deit_ti]
+seeds: [600, 601, 602, 603, 604]
+levels: [100]                # imbalance ratio
+methods:
+  - la
+  - cbs
+  - la_whitened
+  - isda
+  - metasaug
+  - icda
+  - risda
+  - ifa
+  - pooled
+  - joint

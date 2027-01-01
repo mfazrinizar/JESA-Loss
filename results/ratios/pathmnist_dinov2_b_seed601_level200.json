@@ -1,0 +1,105 @@
+{
+ "experiment": "ratios",
+ "dataset": "pathmnist",
+ "backbone": "dinov2_b",
+ "seed": 601,
+ "level": 200,
+ "results": {
+  "la": {
+   "balanced_accuracy": 77.94444561004639,
+   "rarest_third": 66.66666865348816,
+   "macro_f1": 70.6651382446289,
+   "setting": {
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "l2": 0.03,
+    "offset": 0.4
+   },
+   "settings_tried": 7
+  },
+  "la_whitened": {
+   "balanced_accuracy": 76.44444108009338,
+   "rarest_third": 58.16667079925537,
+   "macro_f1": 69.79228973388672,
+   "setting": {
+    "ridge": 10.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "ridge": 1.0,
+    "l2": 0.01,
+    "offset": 0.0
+   },
+   "settings_tried": 24
+  },
+  "isda": {
+   "balanced_accuracy": 78.72222065925598,
+   "rarest_third": 65.16667008399963,
+   "macro_f1": 70.63628387451172,
+   "setting": {
+    "strength": 2.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.03,
+    "offset": 0.2
+   },
+   "settings_tried": 28
+  },
+  "risda": {
+   "balanced_accuracy": 79.16666865348816,
+   "rarest_third": 68.16667318344116,
+   "macro_f1": 70.2194595336914,
+   "setting": {
+    "version": "paper",
+    "graph": "cross_validation",
+    "alpha": 1.0,
+    "beta": 4.0,
+    "weights": "prior",
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "version": "repeated",
+    "graph": "training",
+    "alpha": 0.25,
+    "beta": 2.0,
+    "weights": "class_balanced",
+    "l2": 0.1,
+    "offset": -0.3
+   },
+   "settings_tried": 131
+  },
+  "pooled": {
+   "balanced_accuracy": 78.44444513320923,
+   "rarest_third": 63.66666555404663,
+   "macro_f1": 69.69596862792969,
+   "setting": {
+    "strength": 8.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.01,
+    "offset": 0.2
+   },
+   "settings_tried": 28
+  },
+  "joint": {
+   "balanced_accuracy": 78.94443869590759,
+   "rarest_third": 65.83333015441895,
+   "macro_f1": 70.51995086669922,
+   "setting": {
+    "strength": 4.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.01,
+    "offset": -0.1
+   },
+   "settings_tried": 28
+  }
+ }
+}

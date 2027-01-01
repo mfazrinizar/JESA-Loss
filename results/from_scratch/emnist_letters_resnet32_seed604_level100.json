@@ -1,0 +1,25 @@
+{
+ "experiment": "from_scratch",
+ "dataset": "emnist_letters",
+ "backbone": "resnet32",
+ "seed": 604,
+ "level": 100,
+ "results": {
+  "la": {
+   "balanced_accuracy": 86.53846383094788,
+   "rarest_third": 75.24999380111694
+  },
+  "isda_fixed": {
+   "balanced_accuracy": 86.57692670822144,
+   "rarest_third": 73.37499856948853
+  },
+  "pooled_fixed": {
+   "balanced_accuracy": 86.11539006233215,
+   "rarest_third": 73.50000143051147
+  },
+  "joint_fixed": {
+   "balanced_accuracy": 85.53847074508667,
+   "rarest_third": 71.24999761581421
+  }
+ }
+}

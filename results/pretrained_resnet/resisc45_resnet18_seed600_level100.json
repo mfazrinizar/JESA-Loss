@@ -1,0 +1,67 @@
+{
+ "experiment": "pretrained_resnet",
+ "dataset": "resisc45",
+ "backbone": "resnet18",
+ "seed": 600,
+ "level": 100,
+ "results": {
+  "la": {
+   "balanced_accuracy": 72.05555438995361,
+   "rarest_third": 57.833331823349,
+   "macro_f1": 68.76678466796875,
+   "setting": {
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "l2": 0.03,
+    "offset": 0.6
+   },
+   "settings_tried": 7
+  },
+  "isda": {
+   "balanced_accuracy": 73.16666841506958,
+   "rarest_third": 59.91666316986084,
+   "macro_f1": 69.52494049072266,
+   "setting": {
+    "strength": 1.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.1,
+    "offset": 0.3
+   },
+   "settings_tried": 28
+  },
+  "pooled": {
+   "balanced_accuracy": 74.2222249507904,
+   "rarest_third": 59.49999690055847,
+   "macro_f1": 69.7530746459961,
+   "setting": {
+    "strength": 2.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.03,
+    "offset": 0.4
+   },
+   "settings_tried": 28
+  },
+  "joint": {
+   "balanced_accuracy": 73.80555868148804,
+   "rarest_third": 58.16667079925537,
+   "macro_f1": 70.05606079101562,
+   "setting": {
+    "strength": 2.0,
+    "l2": 0.03
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.03,
+    "offset": 0.4
+   },
+   "settings_tried": 28
+  }
+ }
+}

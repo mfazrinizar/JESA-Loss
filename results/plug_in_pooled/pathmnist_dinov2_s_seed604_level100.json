@@ -1,0 +1,64 @@
+{
+ "experiment": "plug_in_pooled",
+ "dataset": "pathmnist",
+ "backbone": "dinov2_s",
+ "seed": 604,
+ "level": 100,
+ "results": {
+  "metasaug_pooled": {
+   "balanced_accuracy": 80.50000071525574,
+   "rarest_third": 82.16666579246521,
+   "macro_f1": 73.65758514404297,
+   "setting": {
+    "strength": 0.25,
+    "step": 0.3,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 2.0,
+    "step": 0.01,
+    "l2": 0.1,
+    "offset": 0.2
+   },
+   "settings_tried": 18
+  },
+  "icda_pooled": {
+   "balanced_accuracy": 81.55555129051208,
+   "rarest_third": 81.00000023841858,
+   "macro_f1": 75.01832580566406,
+   "setting": {
+    "strength": 0.1,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 0.25,
+    "l2": 0.1,
+    "offset": 0.8
+   },
+   "settings_tried": 13
+  },
+  "risda_pooled": {
+   "balanced_accuracy": 82.22222924232483,
+   "rarest_third": 84.33334231376648,
+   "macro_f1": 75.22127532958984,
+   "setting": {
+    "version": "paper",
+    "graph": "cross_validation",
+    "alpha": 1.0,
+    "beta": 0.25,
+    "weights": "prior",
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "version": "single",
+    "graph": "training",
+    "alpha": 1.0,
+    "beta": 0.75,
+    "weights": "class_balanced",
+    "l2": 0.1,
+    "offset": 0.5
+   },
+   "settings_tried": 131
+  }
+ }
+}

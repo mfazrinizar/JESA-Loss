@@ -1,0 +1,37 @@
+{
+ "experiment": "shift_parts",
+ "dataset": "tissuemnist",
+ "backbone": "dinov2_b",
+ "seed": 601,
+ "level": 100,
+ "results": {
+  "none_0": {
+   "balanced_accuracy": 35.81250011920929,
+   "rarest_third": 21.99999988079071
+  },
+  "both_0.5": {
+   "balanced_accuracy": 36.937499046325684,
+   "rarest_third": 24.75000023841858
+  },
+  "noise_0.5": {
+   "balanced_accuracy": 38.81250023841858,
+   "rarest_third": 26.999998092651367
+  },
+  "lost_0.5": {
+   "balanced_accuracy": 32.874998450279236,
+   "rarest_third": 18.250000476837158
+  },
+  "both_1": {
+   "balanced_accuracy": 38.749998807907104,
+   "rarest_third": 27.500000596046448
+  },
+  "noise_1": {
+   "balanced_accuracy": 41.25000238418579,
+   "rarest_third": 31.749999523162842
+  },
+  "lost_1": {
+   "balanced_accuracy": 30.124998092651367,
+   "rarest_third": 17.000000178813934
+  }
+ }
+}

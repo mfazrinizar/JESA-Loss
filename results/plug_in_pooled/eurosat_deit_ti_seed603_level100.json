@@ -1,0 +1,64 @@
+{
+ "experiment": "plug_in_pooled",
+ "dataset": "eurosat",
+ "backbone": "deit_ti",
+ "seed": 603,
+ "level": 100,
+ "results": {
+  "metasaug_pooled": {
+   "balanced_accuracy": 85.35000085830688,
+   "rarest_third": 79.83333468437195,
+   "macro_f1": 81.77450561523438,
+   "setting": {
+    "strength": 1.0,
+    "step": 0.3,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 4.0,
+    "step": 0.03,
+    "l2": 0.1,
+    "offset": 0.3
+   },
+   "settings_tried": 18
+  },
+  "icda_pooled": {
+   "balanced_accuracy": 85.85000038146973,
+   "rarest_third": 78.83333563804626,
+   "macro_f1": 82.27547454833984,
+   "setting": {
+    "strength": 0.25,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 0.25,
+    "l2": 0.1,
+    "offset": 0.4
+   },
+   "settings_tried": 13
+  },
+  "risda_pooled": {
+   "balanced_accuracy": 85.6499969959259,
+   "rarest_third": 79.16666865348816,
+   "macro_f1": 82.2945556640625,
+   "setting": {
+    "version": "paper",
+    "graph": "training",
+    "alpha": 0.25,
+    "beta": 0.5,
+    "weights": "prior",
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "version": "single",
+    "graph": "training",
+    "alpha": 0.0,
+    "beta": 0.25,
+    "weights": "prior",
+    "l2": 0.1,
+    "offset": 0.4
+   },
+   "settings_tried": 131
+  }
+ }
+}

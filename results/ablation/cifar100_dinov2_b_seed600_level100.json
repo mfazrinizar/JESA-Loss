@@ -1,0 +1,112 @@
+{
+ "experiment": "ablation",
+ "dataset": "cifar100",
+ "backbone": "dinov2_b",
+ "seed": 600,
+ "level": 100,
+ "results": {
+  "la_means": {
+   "balanced_accuracy": 73.20000529289246,
+   "rarest_third": 57.63636827468872,
+   "macro_f1": 70.30986022949219,
+   "setting": {
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "l2": 0.1,
+    "offset": 0.4
+   },
+   "settings_tried": 7
+  },
+  "isda_means": {
+   "balanced_accuracy": 72.65999913215637,
+   "rarest_third": 57.27273225784302,
+   "macro_f1": 69.63056945800781,
+   "setting": {
+    "strength": 0.25,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 2.0,
+    "l2": 0.03,
+    "offset": 0.4
+   },
+   "settings_tried": 28
+  },
+  "separate_means": {
+   "balanced_accuracy": 74.89998936653137,
+   "rarest_third": 59.69696640968323,
+   "macro_f1": 72.27721405029297,
+   "setting": {
+    "strength": 4.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 4.0,
+    "l2": 0.03,
+    "offset": 0.3
+   },
+   "settings_tried": 28
+  },
+  "joint_full": {
+   "balanced_accuracy": 75.27999877929688,
+   "rarest_third": 61.878788471221924,
+   "macro_f1": 72.42781066894531,
+   "setting": {
+    "strength": 4.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 4.0,
+    "l2": 0.01,
+    "offset": 0.3
+   },
+   "settings_tried": 28
+  },
+  "joint_shifted_biases": {
+   "balanced_accuracy": 75.6600022315979,
+   "rarest_third": 62.909090518951416,
+   "macro_f1": 72.1250228881836,
+   "setting": {
+    "strength": 4.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 4.0,
+    "l2": 0.01,
+    "offset": 0.5
+   },
+   "settings_tried": 28
+  },
+  "identity": {
+   "balanced_accuracy": 74.19999241828918,
+   "rarest_third": 57.27273225784302,
+   "macro_f1": 71.68670654296875,
+   "setting": {
+    "strength": 4.0,
+    "l2": 0.03
+   },
+   "setting_f1": {
+    "strength": 4.0,
+    "l2": 0.01,
+    "offset": 0.4
+   },
+   "settings_tried": 28
+  },
+  "diagonal": {
+   "balanced_accuracy": 74.22000169754028,
+   "rarest_third": 61.57575845718384,
+   "macro_f1": 72.10132598876953,
+   "setting": {
+    "strength": 8.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 4.0,
+    "l2": 0.01,
+    "offset": 0.4
+   },
+   "settings_tried": 28
+  }
+ }
+}

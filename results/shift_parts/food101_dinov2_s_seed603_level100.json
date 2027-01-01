@@ -1,0 +1,37 @@
+{
+ "experiment": "shift_parts",
+ "dataset": "food101",
+ "backbone": "dinov2_s",
+ "seed": 603,
+ "level": 100,
+ "results": {
+  "none_0": {
+   "balanced_accuracy": 77.3663341999054,
+   "rarest_third": 70.96970081329346
+  },
+  "both_0.5": {
+   "balanced_accuracy": 77.54455208778381,
+   "rarest_third": 71.75757884979248
+  },
+  "noise_0.5": {
+   "balanced_accuracy": 79.74257469177246,
+   "rarest_third": 76.51515603065491
+  },
+  "lost_0.5": {
+   "balanced_accuracy": 74.55445528030396,
+   "rarest_third": 65.00000357627869
+  },
+  "both_1": {
+   "balanced_accuracy": 77.52475142478943,
+   "rarest_third": 71.96969985961914
+  },
+  "noise_1": {
+   "balanced_accuracy": 80.34653663635254,
+   "rarest_third": 78.60605716705322
+  },
+  "lost_1": {
+   "balanced_accuracy": 70.52475214004517,
+   "rarest_third": 56.515151262283325
+  }
+ }
+}

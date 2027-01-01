@@ -1,0 +1,64 @@
+{
+ "experiment": "plug_in_joint",
+ "dataset": "cifar100",
+ "backbone": "deit_ti",
+ "seed": 603,
+ "level": 100,
+ "results": {
+  "metasaug_joint": {
+   "balanced_accuracy": 63.019996881484985,
+   "rarest_third": 61.15151643753052,
+   "macro_f1": 58.04285430908203,
+   "setting": {
+    "strength": 2.0,
+    "step": 0.3,
+    "l2": 0.03
+   },
+   "setting_f1": {
+    "strength": 2.0,
+    "step": 0.3,
+    "l2": 0.03,
+    "offset": 0.6
+   },
+   "settings_tried": 15
+  },
+  "icda_joint": {
+   "balanced_accuracy": 63.93999457359314,
+   "rarest_third": 56.303030252456665,
+   "macro_f1": 59.250587463378906,
+   "setting": {
+    "strength": 1.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "l2": 0.03,
+    "offset": 0.5
+   },
+   "settings_tried": 13
+  },
+  "risda_joint": {
+   "balanced_accuracy": 63.62000107765198,
+   "rarest_third": 59.030306339263916,
+   "macro_f1": 58.220584869384766,
+   "setting": {
+    "version": "paper",
+    "graph": "training",
+    "alpha": 0.25,
+    "beta": 2.0,
+    "weights": "prior",
+    "l2": 0.03
+   },
+   "setting_f1": {
+    "version": "repeated",
+    "graph": "cross_validation",
+    "alpha": 0.0,
+    "beta": 1.0,
+    "weights": "prior",
+    "l2": 0.1,
+    "offset": 0.5
+   },
+   "settings_tried": 131
+  }
+ }
+}

@@ -1,0 +1,9 @@
+# A ResNet-32 trained from scratch. Nothing is tuned.
+name: from_scratch
+kind: from_scratch
+datasets: [bloodmnist, organamnist, dermamnist, pathmnist, tissuemnist, eurosat, svhn, galaxy10,
+           emnist_letters, cifar100, resisc45, food101]
+backbones: [resnet32]
+seeds: [600, 601, 602, 603, 604]
+levels: [100]                # imbalance ratio
+methods: [la, isda_fixed, pooled_fixed, joint_fixed]

@@ -1,0 +1,25 @@
+{
+ "experiment": "from_scratch",
+ "dataset": "organamnist",
+ "backbone": "resnet32",
+ "seed": 603,
+ "level": 100,
+ "results": {
+  "la": {
+   "balanced_accuracy": 88.81818652153015,
+   "rarest_third": 83.33333730697632
+  },
+  "isda_fixed": {
+   "balanced_accuracy": 90.45454859733582,
+   "rarest_third": 88.66666555404663
+  },
+  "pooled_fixed": {
+   "balanced_accuracy": 89.95455503463745,
+   "rarest_third": 86.16666793823242
+  },
+  "joint_fixed": {
+   "balanced_accuracy": 89.72727656364441,
+   "rarest_third": 87.1666669845581
+  }
+ }
+}

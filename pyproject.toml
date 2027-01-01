@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jesa"
+version = "0.1.0"
+description = "Jointly estimated semantic augmentation: a loss for long-tailed classification"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "M. Fazri Nizar" }]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pyyaml>=6.0",
+]
+keywords = ["long-tailed classification", "class imbalance", "semantic data augmentation", "loss function"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+
+[project.urls]
+Repository = "https://github.com/mfazrinizar/JESA-Loss"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5"]
+# reading the image datasets and running the backbones (jesa-features, training networks)
+data = ["timm>=1.0", "safetensors>=0.4", "huggingface_hub>=0.20", "pyarrow>=14", "Pillow>=9"]
+
+[project.scripts]
+jesa-features = "jesa.cli.features:main"
+jesa-run = "jesa.cli.run:main"
+jesa-tables = "jesa.cli.tables:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = [
+    "equivalence: recomputes released results; skipped unless JESA_FEATURES gives the folder with the feature files",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

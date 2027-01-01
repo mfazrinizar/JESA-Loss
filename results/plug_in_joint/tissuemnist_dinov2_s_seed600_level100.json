@@ -1,0 +1,64 @@
+{
+ "experiment": "plug_in_joint",
+ "dataset": "tissuemnist",
+ "backbone": "dinov2_s",
+ "seed": 600,
+ "level": 100,
+ "results": {
+  "metasaug_joint": {
+   "balanced_accuracy": 38.81250023841858,
+   "rarest_third": 38.24999928474426,
+   "macro_f1": 31.138383865356445,
+   "setting": {
+    "strength": 1.0,
+    "step": 0.3,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 1.0,
+    "step": 0.3,
+    "l2": 0.03,
+    "offset": 0.4
+   },
+   "settings_tried": 18
+  },
+  "icda_joint": {
+   "balanced_accuracy": 38.31250071525574,
+   "rarest_third": 36.250001192092896,
+   "macro_f1": 33.70882797241211,
+   "setting": {
+    "strength": 1.0,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 0.25,
+    "l2": 0.1,
+    "offset": 0.4
+   },
+   "settings_tried": 13
+  },
+  "risda_joint": {
+   "balanced_accuracy": 38.68749737739563,
+   "rarest_third": 36.75000071525574,
+   "macro_f1": 32.41740417480469,
+   "setting": {
+    "version": "paper",
+    "graph": "training",
+    "alpha": 0.1,
+    "beta": 1.0,
+    "weights": "prior",
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "version": "repeated",
+    "graph": "cross_validation",
+    "alpha": 0.0,
+    "beta": 0.25,
+    "weights": "prior",
+    "l2": 0.1,
+    "offset": 0.3
+   },
+   "settings_tried": 131
+  }
+ }
+}

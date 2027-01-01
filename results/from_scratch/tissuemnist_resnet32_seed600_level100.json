@@ -1,0 +1,25 @@
+{
+ "experiment": "from_scratch",
+ "dataset": "tissuemnist",
+ "backbone": "resnet32",
+ "seed": 600,
+ "level": 100,
+ "results": {
+  "la": {
+   "balanced_accuracy": 34.187501668930054,
+   "rarest_third": 11.249999701976776
+  },
+  "isda_fixed": {
+   "balanced_accuracy": 33.375000953674316,
+   "rarest_third": 9.25000011920929
+  },
+  "pooled_fixed": {
+   "balanced_accuracy": 33.000001311302185,
+   "rarest_third": 5.499999970197678
+  },
+  "joint_fixed": {
+   "balanced_accuracy": 34.74999964237213,
+   "rarest_third": 8.999999612569809
+  }
+ }
+}

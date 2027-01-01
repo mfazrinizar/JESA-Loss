@@ -1,0 +1,64 @@
+{
+ "experiment": "plug_in_joint",
+ "dataset": "dermamnist",
+ "backbone": "deit_ti",
+ "seed": 603,
+ "level": 100,
+ "results": {
+  "metasaug_joint": {
+   "balanced_accuracy": 51.297396421432495,
+   "rarest_third": 41.25494062900543,
+   "macro_f1": 45.41858673095703,
+   "setting": {
+    "strength": 2.0,
+    "step": 1.0,
+    "l2": 0.01
+   },
+   "setting_f1": {
+    "strength": 2.0,
+    "step": 1.0,
+    "l2": 0.01,
+    "offset": 0.3
+   },
+   "settings_tried": 18
+  },
+  "icda_joint": {
+   "balanced_accuracy": 46.36028707027435,
+   "rarest_third": 30.912384390830994,
+   "macro_f1": 44.32783126831055,
+   "setting": {
+    "strength": 0.1,
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "strength": 0.1,
+    "l2": 0.1,
+    "offset": 0.2
+   },
+   "settings_tried": 13
+  },
+  "risda_joint": {
+   "balanced_accuracy": 46.36010825634003,
+   "rarest_third": 23.567193746566772,
+   "macro_f1": 45.10487747192383,
+   "setting": {
+    "version": "single",
+    "graph": "training",
+    "alpha": 0.25,
+    "beta": 0.75,
+    "weights": "class_balanced",
+    "l2": 0.1
+   },
+   "setting_f1": {
+    "version": "single",
+    "graph": "training",
+    "alpha": 0.25,
+    "beta": 0.75,
+    "weights": "class_balanced",
+    "l2": 0.1,
+    "offset": 0.1
+   },
+   "settings_tried": 131
+  }
+ }
+}

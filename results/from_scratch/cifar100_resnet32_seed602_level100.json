@@ -1,0 +1,25 @@
+{
+ "experiment": "from_scratch",
+ "dataset": "cifar100",
+ "backbone": "resnet32",
+ "seed": 602,
+ "level": 100,
+ "results": {
+  "la": {
+   "balanced_accuracy": 40.63999950885773,
+   "rarest_third": 22.969697415828705
+  },
+  "isda_fixed": {
+   "balanced_accuracy": 41.019999980926514,
+   "rarest_third": 21.090909838676453
+  },
+  "pooled_fixed": {
+   "balanced_accuracy": 40.40000140666962,
+   "rarest_third": 20.000000298023224
+  },
+  "joint_fixed": {
+   "balanced_accuracy": 40.860000252723694,
+   "rarest_third": 20.848485827445984
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "experiment": "from_scratch",
+ "dataset": "dermamnist",
+ "backbone": "resnet32",
+ "seed": 603,
+ "level": 100,
+ "results": {
+  "la": {
+   "balanced_accuracy": 45.296937227249146,
+   "rarest_third": 16.222001612186432
+  },
+  "isda_fixed": {
+   "balanced_accuracy": 48.84636700153351,
+   "rarest_third": 16.63372814655304
+  },
+  "pooled_fixed": {
+   "balanced_accuracy": 44.56431865692139,
+   "rarest_third": 13.949275016784668
+  },
+  "joint_fixed": {
+   "balanced_accuracy": 47.793418169021606,
+   "rarest_third": 16.847826540470123
+  }
+ }
+}

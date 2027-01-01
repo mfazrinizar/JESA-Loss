@@ -1,0 +1,37 @@
+{
+ "experiment": "shift_parts",
+ "dataset": "cifar100",
+ "backbone": "dinov2_s",
+ "seed": 604,
+ "level": 100,
+ "results": {
+  "none_0": {
+   "balanced_accuracy": 72.35999703407288,
+   "rarest_third": 64.3636405467987
+  },
+  "both_0.5": {
+   "balanced_accuracy": 72.35999703407288,
+   "rarest_third": 64.72727656364441
+  },
+  "noise_0.5": {
+   "balanced_accuracy": 74.6199905872345,
+   "rarest_third": 70.84848880767822
+  },
+  "lost_0.5": {
+   "balanced_accuracy": 68.65999698638916,
+   "rarest_third": 56.060606241226196
+  },
+  "both_1": {
+   "balanced_accuracy": 72.06000089645386,
+   "rarest_third": 64.42424654960632
+  },
+  "noise_1": {
+   "balanced_accuracy": 75.74000358581543,
+   "rarest_third": 75.21212100982666
+  },
+  "lost_1": {
+   "balanced_accuracy": 63.11999559402466,
+   "rarest_third": 46.30303084850311
+  }
+ }
+}

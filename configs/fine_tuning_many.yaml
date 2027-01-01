@@ -1,0 +1,9 @@
+# Training every layer of a pretrained network, datasets with 26 to 101 classes.
+name: fine_tuning_many
+kind: fine_tuning
+datasets: [emnist_letters, cifar100, resisc45, food101]
+backbones: [dinov2_s, resnet18]
+seeds: [600, 601, 602, 603, 604]
+levels: [100]                # imbalance ratio
+methods: [ce, la, isda_fixed, pooled_fixed, joint_fixed]
+epochs: 10

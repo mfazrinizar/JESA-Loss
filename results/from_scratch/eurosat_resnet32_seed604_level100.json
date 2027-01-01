@@ -1,0 +1,25 @@
+{
+ "experiment": "from_scratch",
+ "dataset": "eurosat",
+ "backbone": "resnet32",
+ "seed": 604,
+ "level": 100,
+ "results": {
+  "la": {
+   "balanced_accuracy": 74.20000433921814,
+   "rarest_third": 55.00000715255737
+  },
+  "isda_fixed": {
+   "balanced_accuracy": 74.6500015258789,
+   "rarest_third": 58.33333730697632
+  },
+  "pooled_fixed": {
+   "balanced_accuracy": 75.0,
+   "rarest_third": 54.333341121673584
+  },
+  "joint_fixed": {
+   "balanced_accuracy": 73.35000038146973,
+   "rarest_third": 52.166664600372314
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "experiment": "from_scratch",
+ "dataset": "food101",
+ "backbone": "resnet32",
+ "seed": 601,
+ "level": 100,
+ "results": {
+  "la": {
+   "balanced_accuracy": 22.336633503437042,
+   "rarest_third": 12.81818300485611
+  },
+  "isda_fixed": {
+   "balanced_accuracy": 22.37623631954193,
+   "rarest_third": 11.54545471072197
+  },
+  "pooled_fixed": {
+   "balanced_accuracy": 22.346533834934235,
+   "rarest_third": 12.757575511932373
+  },
+  "joint_fixed": {
+   "balanced_accuracy": 23.16831648349762,
+   "rarest_third": 12.666666507720947
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "experiment": "from_scratch",
+ "dataset": "bloodmnist",
+ "backbone": "resnet32",
+ "seed": 603,
+ "level": 100,
+ "results": {
+  "la": {
+   "balanced_accuracy": 90.68287014961243,
+   "rarest_third": 97.74999618530273
+  },
+  "isda_fixed": {
+   "balanced_accuracy": 91.19048118591309,
+   "rarest_third": 98.7500011920929
+  },
+  "pooled_fixed": {
+   "balanced_accuracy": 91.21968746185303,
+   "rarest_third": 98.50000143051147
+  },
+  "joint_fixed": {
+   "balanced_accuracy": 92.14561581611633,
+   "rarest_third": 98.25000166893005
+  }
+ }
+}

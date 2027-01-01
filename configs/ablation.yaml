@@ -1,0 +1,9 @@
+# The parts of the proposed loss, one changed at a time.
+name: ablation
+kind: long_tailed
+datasets: [bloodmnist, organamnist, dermamnist, pathmnist, tissuemnist, eurosat, svhn, galaxy10,
+           emnist_letters, cifar100, resisc45, food101]
+backbones: [dinov2_s, dinov2_b, deit_ti]
+seeds: [600, 601, 602, 603, 604]
+levels: [100]                # imbalance ratio
+methods: [la_means, isda_means, separate_means, joint_full, joint_shifted_biases, identity, diagonal]

@@ -1,0 +1,37 @@
+{
+ "experiment": "shift_parts",
+ "dataset": "dermamnist",
+ "backbone": "dinov2_s",
+ "seed": 604,
+ "level": 100,
+ "results": {
+  "none_0": {
+   "balanced_accuracy": 53.77413034439087,
+   "rarest_third": 61.064594984054565
+  },
+  "both_0.5": {
+   "balanced_accuracy": 54.986369609832764,
+   "rarest_third": 62.20095753669739
+  },
+  "noise_0.5": {
+   "balanced_accuracy": 56.275904178619385,
+   "rarest_third": 67.1052634716034
+  },
+  "lost_0.5": {
+   "balanced_accuracy": 52.30832099914551,
+   "rarest_third": 59.92823243141174
+  },
+  "both_1": {
+   "balanced_accuracy": 53.09519171714783,
+   "rarest_third": 57.65550136566162
+  },
+  "noise_1": {
+   "balanced_accuracy": 56.7016065120697,
+   "rarest_third": 63.69616985321045
+  },
+  "lost_1": {
+   "balanced_accuracy": 45.968881249427795,
+   "rarest_third": 56.5191388130188
+  }
+ }
+}

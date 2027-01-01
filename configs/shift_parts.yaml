@@ -1,0 +1,8 @@
+# The two parts of the correction, removed noise and lost class differences, each one alone.
+name: shift_parts
+kind: shift_parts
+datasets: [bloodmnist, organamnist, dermamnist, pathmnist, tissuemnist, eurosat, svhn, galaxy10,
+           emnist_letters, cifar100, resisc45, food101]
+backbones: [dinov2_s, dinov2_b, deit_ti]
+seeds: [600, 601, 602, 603, 604]
+levels: [100]                # imbalance ratio

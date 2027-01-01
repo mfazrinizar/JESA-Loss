@@ -1,0 +1,9 @@
+# Training every layer of a pretrained network, datasets with up to 11 classes.
+name: fine_tuning
+kind: fine_tuning
+datasets: [bloodmnist, organamnist, dermamnist, pathmnist, tissuemnist, eurosat, svhn, galaxy10]
+backbones: [dinov2_s, resnet18]
+seeds: [600, 601, 602, 603, 604]
+levels: [100]                # imbalance ratio
+methods: [ce, la, isda_fixed, pooled_fixed, joint_fixed]
+epochs: 20

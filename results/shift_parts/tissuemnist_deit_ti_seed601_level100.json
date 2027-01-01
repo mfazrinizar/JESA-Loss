@@ -1,0 +1,37 @@
+{
+ "experiment": "shift_parts",
+ "dataset": "tissuemnist",
+ "backbone": "deit_ti",
+ "seed": 601,
+ "level": 100,
+ "results": {
+  "none_0": {
+   "balanced_accuracy": 36.125001311302185,
+   "rarest_third": 28.49999964237213
+  },
+  "both_0.5": {
+   "balanced_accuracy": 36.43749952316284,
+   "rarest_third": 29.249998927116394
+  },
+  "noise_0.5": {
+   "balanced_accuracy": 38.37500214576721,
+   "rarest_third": 33.50000083446503
+  },
+  "lost_0.5": {
+   "balanced_accuracy": 32.999998331069946,
+   "rarest_third": 24.250000715255737
+  },
+  "both_1": {
+   "balanced_accuracy": 35.56250035762787,
+   "rarest_third": 26.999998092651367
+  },
+  "noise_1": {
+   "balanced_accuracy": 39.31249976158142,
+   "rarest_third": 36.75000071525574
+  },
+  "lost_1": {
+   "balanced_accuracy": 29.187500476837158,
+   "rarest_third": 18.000000715255737
+  }
+ }
+}

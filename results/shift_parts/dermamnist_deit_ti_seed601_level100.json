@@ -1,0 +1,37 @@
+{
+ "experiment": "shift_parts",
+ "dataset": "dermamnist",
+ "backbone": "deit_ti",
+ "seed": 601,
+ "level": 100,
+ "results": {
+  "none_0": {
+   "balanced_accuracy": 49.056658148765564,
+   "rarest_third": 32.11711645126343
+  },
+  "both_0.5": {
+   "balanced_accuracy": 50.40448307991028,
+   "rarest_third": 35.45045256614685
+  },
+  "noise_0.5": {
+   "balanced_accuracy": 53.38846445083618,
+   "rarest_third": 41.86937212944031
+  },
+  "lost_0.5": {
+   "balanced_accuracy": 43.776243925094604,
+   "rarest_third": 19.752252101898193
+  },
+  "both_1": {
+   "balanced_accuracy": 46.7315137386322,
+   "rarest_third": 23.716217279434204
+  },
+  "noise_1": {
+   "balanced_accuracy": 55.81067204475403,
+   "rarest_third": 49.59459602832794
+  },
+  "lost_1": {
+   "balanced_accuracy": 37.345090508461,
+   "rarest_third": 10.720720887184143
+  }
+ }
+}

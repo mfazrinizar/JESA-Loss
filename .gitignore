@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Datasets and features, downloaded or produced locally. Root folders only, so that the jesa.data package is kept.
+/data/
+/features/
+*.npz
+*.npy
+*.pt
+*.safetensors
+*.parquet
+*.tmp
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store

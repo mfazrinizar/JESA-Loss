@@ -1,0 +1,25 @@
+{
+ "experiment": "from_scratch",
+ "dataset": "svhn",
+ "backbone": "resnet32",
+ "seed": 604,
+ "level": 100,
+ "results": {
+  "la": {
+   "balanced_accuracy": 77.10000276565552,
+   "rarest_third": 65.33333659172058
+  },
+  "isda_fixed": {
+   "balanced_accuracy": 76.5999972820282,
+   "rarest_third": 59.6666693687439
+  },
+  "pooled_fixed": {
+   "balanced_accuracy": 73.80000352859497,
+   "rarest_third": 57.16667175292969
+  },
+  "joint_fixed": {
+   "balanced_accuracy": 75.99999904632568,
+   "rarest_third": 62.166666984558105
+  }
+ }
+}

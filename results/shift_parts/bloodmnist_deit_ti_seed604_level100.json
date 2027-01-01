@@ -1,0 +1,37 @@
+{
+ "experiment": "shift_parts",
+ "dataset": "bloodmnist",
+ "backbone": "deit_ti",
+ "seed": 604,
+ "level": 100,
+ "results": {
+  "none_0": {
+   "balanced_accuracy": 84.5597505569458,
+   "rarest_third": 82.25926160812378
+  },
+  "both_0.5": {
+   "balanced_accuracy": 84.60372686386108,
+   "rarest_third": 83.49382877349854
+  },
+  "noise_0.5": {
+   "balanced_accuracy": 85.72816848754883,
+   "rarest_third": 87.50617504119873
+  },
+  "lost_0.5": {
+   "balanced_accuracy": 83.5564374923706,
+   "rarest_third": 78.67283821105957
+  },
+  "both_1": {
+   "balanced_accuracy": 83.56371521949768,
+   "rarest_third": 83.06790590286255
+  },
+  "noise_1": {
+   "balanced_accuracy": 86.79375648498535,
+   "rarest_third": 92.38580465316772
+  },
+  "lost_1": {
+   "balanced_accuracy": 81.75926208496094,
+   "rarest_third": 74.9691367149353
+  }
+ }
+}

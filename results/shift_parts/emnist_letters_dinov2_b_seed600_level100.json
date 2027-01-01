@@ -1,0 +1,37 @@
+{
+ "experiment": "shift_parts",
+ "dataset": "emnist_letters",
+ "backbone": "dinov2_b",
+ "seed": 600,
+ "level": 100,
+ "results": {
+  "none_0": {
+   "balanced_accuracy": 72.23076820373535,
+   "rarest_third": 61.37499809265137
+  },
+  "both_0.5": {
+   "balanced_accuracy": 71.92308306694031,
+   "rarest_third": 59.62499976158142
+  },
+  "noise_0.5": {
+   "balanced_accuracy": 75.46154260635376,
+   "rarest_third": 68.62499713897705
+  },
+  "lost_0.5": {
+   "balanced_accuracy": 67.53846406936646,
+   "rarest_third": 50.62500238418579
+  },
+  "both_1": {
+   "balanced_accuracy": 70.96153497695923,
+   "rarest_third": 55.62500357627869
+  },
+  "noise_1": {
+   "balanced_accuracy": 77.57691740989685,
+   "rarest_third": 74.00000095367432
+  },
+  "lost_1": {
+   "balanced_accuracy": 62.23077178001404,
+   "rarest_third": 39.625000953674316
+  }
+ }
+}

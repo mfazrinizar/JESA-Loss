@@ -1,0 +1,37 @@
+{
+ "experiment": "shift_parts",
+ "dataset": "eurosat",
+ "backbone": "deit_ti",
+ "seed": 602,
+ "level": 100,
+ "results": {
+  "none_0": {
+   "balanced_accuracy": 82.09999799728394,
+   "rarest_third": 65.99999666213989
+  },
+  "both_0.5": {
+   "balanced_accuracy": 81.99999928474426,
+   "rarest_third": 66.00000262260437
+  },
+  "noise_0.5": {
+   "balanced_accuracy": 83.50000381469727,
+   "rarest_third": 69.9999988079071
+  },
+  "lost_0.5": {
+   "balanced_accuracy": 79.94999885559082,
+   "rarest_third": 61.33333444595337
+  },
+  "both_1": {
+   "balanced_accuracy": 82.09999799728394,
+   "rarest_third": 66.33333563804626
+  },
+  "noise_1": {
+   "balanced_accuracy": 84.6500039100647,
+   "rarest_third": 73.499995470047
+  },
+  "lost_1": {
+   "balanced_accuracy": 77.50000357627869,
+   "rarest_third": 55.83333373069763
+  }
+ }
+}

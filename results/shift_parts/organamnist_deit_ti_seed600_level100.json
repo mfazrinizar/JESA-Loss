@@ -1,0 +1,37 @@
+{
+ "experiment": "shift_parts",
+ "dataset": "organamnist",
+ "backbone": "deit_ti",
+ "seed": 600,
+ "level": 100,
+ "results": {
+  "none_0": {
+   "balanced_accuracy": 86.13635897636414,
+   "rarest_third": 75.99999904632568
+  },
+  "both_0.5": {
+   "balanced_accuracy": 86.4545464515686,
+   "rarest_third": 78.16666960716248
+  },
+  "noise_0.5": {
+   "balanced_accuracy": 87.72726655006409,
+   "rarest_third": 80.83333969116211
+  },
+  "lost_0.5": {
+   "balanced_accuracy": 84.90909337997437,
+   "rarest_third": 73.499995470047
+  },
+  "both_1": {
+   "balanced_accuracy": 86.49999499320984,
+   "rarest_third": 78.83333563804626
+  },
+  "noise_1": {
+   "balanced_accuracy": 88.59091401100159,
+   "rarest_third": 83.1666648387909
+  },
+  "lost_1": {
+   "balanced_accuracy": 82.86363482475281,
+   "rarest_third": 71.16666436195374
+  }
+ }
+}

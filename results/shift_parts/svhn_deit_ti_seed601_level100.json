@@ -1,0 +1,37 @@
+{
+ "experiment": "shift_parts",
+ "dataset": "svhn",
+ "backbone": "deit_ti",
+ "seed": 601,
+ "level": 100,
+ "results": {
+  "none_0": {
+   "balanced_accuracy": 26.499998569488525,
+   "rarest_third": 14.33333307504654
+  },
+  "both_0.5": {
+   "balanced_accuracy": 27.249997854232788,
+   "rarest_third": 15.166667103767395
+  },
+  "noise_0.5": {
+   "balanced_accuracy": 30.500000715255737,
+   "rarest_third": 16.833333671092987
+  },
+  "lost_0.5": {
+   "balanced_accuracy": 23.149998486042023,
+   "rarest_third": 11.500000208616257
+  },
+  "both_1": {
+   "balanced_accuracy": 27.3499995470047,
+   "rarest_third": 13.66666704416275
+  },
+  "noise_1": {
+   "balanced_accuracy": 33.649998903274536,
+   "rarest_third": 19.333332777023315
+  },
+  "lost_1": {
+   "balanced_accuracy": 18.49999874830246,
+   "rarest_third": 9.000000357627869
+  }
+ }
+}

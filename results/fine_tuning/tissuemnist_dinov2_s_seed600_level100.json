@@ -1,0 +1,234 @@
+{
+ "experiment": "fine_tuning",
+ "dataset": "tissuemnist",
+ "backbone": "dinov2_s",
+ "seed": 600,
+ "level": 100,
+ "results": {
+  "ce": {
+   "trained": {
+    "balanced_accuracy": 34.87499952316284,
+    "rarest_third": 3.500000014901161,
+    "recall": [
+     77.0,
+     31.5,
+     62.0,
+     20.5,
+     4.0,
+     14.0,
+     3.0,
+     67.0
+    ]
+   },
+   "fitted_biases": {
+    "balanced_accuracy": 35.56250035762787,
+    "rarest_third": 4.249999672174454,
+    "recall": [
+     80.0,
+     28.0,
+     65.5,
+     21.5,
+     2.0,
+     14.0,
+     6.5,
+     67.0
+    ]
+   },
+   "variance_ratio": 1.0543,
+   "refitted": {
+    "balanced_accuracy": 34.74999964237213,
+    "rarest_third": 1.9999999552965164,
+    "recall": [
+     80.0,
+     31.5,
+     66.0,
+     16.5,
+     1.5,
+     17.0,
+     2.5,
+     63.0
+    ]
+   }
+  },
+  "la": {
+   "trained": {
+    "balanced_accuracy": 43.12500059604645,
+    "rarest_third": 32.499998807907104,
+    "recall": [
+     63.5,
+     43.0,
+     54.0,
+     35.5,
+     30.0,
+     29.5,
+     35.0,
+     54.5
+    ]
+   },
+   "fitted_biases": {
+    "balanced_accuracy": 43.87499988079071,
+    "rarest_third": 37.5,
+    "recall": [
+     64.5,
+     38.0,
+     57.0,
+     36.5,
+     28.5,
+     30.0,
+     46.5,
+     50.0
+    ]
+   },
+   "variance_ratio": 1.0586,
+   "refitted": {
+    "balanced_accuracy": 43.75,
+    "rarest_third": 33.49999785423279,
+    "recall": [
+     62.5,
+     36.0,
+     57.5,
+     34.5,
+     28.5,
+     37.5,
+     38.5,
+     55.0
+    ]
+   }
+  },
+  "isda_fixed": {
+   "trained": {
+    "balanced_accuracy": 45.875000953674316,
+    "rarest_third": 34.25000011920929,
+    "recall": [
+     68.0,
+     42.5,
+     51.0,
+     39.5,
+     38.5,
+     36.5,
+     30.0,
+     61.0
+    ]
+   },
+   "fitted_biases": {
+    "balanced_accuracy": 45.249998569488525,
+    "rarest_third": 37.00000047683716,
+    "recall": [
+     70.0,
+     38.5,
+     52.0,
+     38.0,
+     35.0,
+     35.0,
+     39.0,
+     54.5
+    ]
+   },
+   "variance_ratio": 1.0884,
+   "refitted": {
+    "balanced_accuracy": 43.37499737739563,
+    "rarest_third": 31.749999523162842,
+    "recall": [
+     71.0,
+     31.0,
+     61.5,
+     34.5,
+     34.5,
+     34.5,
+     29.0,
+     51.0
+    ]
+   }
+  },
+  "pooled_fixed": {
+   "trained": {
+    "balanced_accuracy": 44.62499916553497,
+    "rarest_third": 30.000001192092896,
+    "recall": [
+     65.5,
+     39.5,
+     54.5,
+     38.0,
+     35.0,
+     32.5,
+     25.0,
+     67.0
+    ]
+   },
+   "fitted_biases": {
+    "balanced_accuracy": 45.81250250339508,
+    "rarest_third": 34.50000286102295,
+    "recall": [
+     65.5,
+     41.0,
+     55.5,
+     42.5,
+     33.0,
+     33.0,
+     36.0,
+     60.0
+    ]
+   },
+   "variance_ratio": 1.1001,
+   "refitted": {
+    "balanced_accuracy": 44.37500238418579,
+    "rarest_third": 31.25,
+    "recall": [
+     64.0,
+     42.0,
+     59.5,
+     40.0,
+     29.5,
+     32.0,
+     33.0,
+     55.0
+    ]
+   }
+  },
+  "joint_fixed": {
+   "trained": {
+    "balanced_accuracy": 44.81249749660492,
+    "rarest_third": 36.75000071525574,
+    "recall": [
+     64.0,
+     41.5,
+     50.5,
+     36.0,
+     31.5,
+     37.0,
+     42.0,
+     56.0
+    ]
+   },
+   "fitted_biases": {
+    "balanced_accuracy": 44.81249749660492,
+    "rarest_third": 36.75000071525574,
+    "recall": [
+     64.0,
+     41.5,
+     50.5,
+     36.0,
+     31.5,
+     37.0,
+     42.0,
+     56.0
+    ]
+   },
+   "variance_ratio": 1.1132,
+   "refitted": {
+    "balanced_accuracy": 42.1875,
+    "rarest_third": 25.999999046325684,
+    "recall": [
+     65.5,
+     39.0,
+     58.5,
+     33.0,
+     22.5,
+     34.5,
+     29.5,
+     55.0
+    ]
+   }
+  }
+ }
+}

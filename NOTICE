@@ -1,0 +1,43 @@
+JESA: Jointly Estimated Semantic Augmentation
+Copyright 2027 M. Fazri Nizar
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository contains no third-party code. It uses PyTorch, NumPy, SciPy and PyYAML (and, when installed, timm,
+safetensors, huggingface_hub, PyArrow and Pillow) only as dependencies.
+
+
+Methods restated without any of their code
+------------------------------------------
+
+  Logit adjustment      Menon et al., "Long-tail learning via logit adjustment", ICLR 2021
+                        src/jesa/methods/logit_adjustment.py
+  Class-Balanced        Zhu et al., "Class-Balanced Softmax: A Bayes theory-based method for long-tailed recognition",
+  Softmax               Pattern Recognition 183 (2027) 114961
+                        src/jesa/methods/logit_adjustment.py
+  ISDA                  Wang et al., "Implicit Semantic Data Augmentation for Deep Networks", NeurIPS 2019
+                        src/jesa/methods/semantic.py (ClassWise)
+  MetaSAug              Li et al., "MetaSAug: Meta Semantic Augmentation for Long-Tailed Visual Recognition",
+                        CVPR 2021
+                        src/jesa/methods/metasaug.py
+  RISDA                 Chen et al., "Imagine by Reasoning: A Reasoning-Based Implicit Semantic Data Augmentation for
+                        Long-Tailed Classification", AAAI 2022
+                        src/jesa/methods/risda.py
+  ICDA                  Zhou et al., "Towards Robust and Generalizable Learning via Implicit Counterfactual Data
+                        Augmentation", Pattern Recognition 179 (2026) 113845
+                        src/jesa/methods/icda.py
+  IFA (EIFA-KD)         Deng et al., "EIFA-KD: Explicit and implicit feature augmentation with knowledge distillation for
+                        long-tailed visual data classification", Pattern Recognition 171 (2026) 112129
+                        src/jesa/methods/ifa.py
+
+The implementations of MetaSAug, RISDA, ICDA and IFA are for linear classifiers on fixed features. They are not the
+authors' pipelines (docs/methods.md).
+
+
+Data and weights
+----------------
+
+The repository distributes no datasets, no features and no weights. docs/data.md lists the sources of the datasets
+(MedMNIST+, EuroSAT, SVHN, Galaxy10 DECaLS, EMNIST, CIFAR-100, NWPU-RESISC45, Food-101) and of the backbones (DINOv2,
+DeiT, ResNet-18). They remain under the terms of their providers. The example images in docs/architecture.png are from
+BloodMNIST, a part of MedMNIST v2 (Yang et al., Scientific Data 2023), under CC BY 4.0.

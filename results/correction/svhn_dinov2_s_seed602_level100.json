@@ -1,0 +1,49 @@
+{
+ "experiment": "correction",
+ "dataset": "svhn",
+ "backbone": "dinov2_s",
+ "seed": 602,
+ "level": 100,
+ "results": {
+  "strength_0": {
+   "true_distance": 2.6905765533447266,
+   "expected_distance": 62.545955657958984,
+   "distance": 53.05330276489258,
+   "error": 42.0911750793457,
+   "balanced_accuracy": 27.500003576278687,
+   "rarest_third": 13.66666704416275
+  },
+  "strength_0.25": {
+   "true_distance": 2.6905765533447266,
+   "expected_distance": 62.545955657958984,
+   "distance": 32.9503059387207,
+   "error": 26.50264549255371,
+   "balanced_accuracy": 27.649998664855957,
+   "rarest_third": 14.499999582767487
+  },
+  "strength_0.5": {
+   "true_distance": 2.6905765533447266,
+   "expected_distance": 62.545955657958984,
+   "distance": 17.968767166137695,
+   "error": 15.242476463317871,
+   "balanced_accuracy": 28.200000524520874,
+   "rarest_third": 14.000000059604645
+  },
+  "strength_0.75": {
+   "true_distance": 2.6905765533447266,
+   "expected_distance": 62.545955657958984,
+   "distance": 8.108691215515137,
+   "error": 8.3106689453125,
+   "balanced_accuracy": 28.099998831748962,
+   "rarest_third": 12.999999523162842
+  },
+  "strength_1": {
+   "true_distance": 2.6905765533447266,
+   "expected_distance": 62.545955657958984,
+   "distance": 3.3700790405273438,
+   "error": 5.707223415374756,
+   "balanced_accuracy": 27.85000205039978,
+   "rarest_third": 9.999999403953552
+  }
+ }
+}

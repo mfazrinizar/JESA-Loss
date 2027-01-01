@@ -1,0 +1,9 @@
+# Other imbalance ratios.
+name: ratios
+kind: long_tailed
+datasets: [bloodmnist, organamnist, dermamnist, pathmnist, tissuemnist, eurosat, svhn, galaxy10,
+           emnist_letters, cifar100, resisc45, food101]
+backbones: [dinov2_s, dinov2_b, deit_ti]
+seeds: [600, 601, 602, 603, 604]
+levels: [10, 50, 200]        # imbalance ratio
+methods: [la, la_whitened, isda, risda, pooled, joint]
